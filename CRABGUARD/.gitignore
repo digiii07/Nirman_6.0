@@ -1,0 +1,23 @@
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+secrets.h
+credentials.h
+
+# Arduino build files
+build/
+*.elf
+*.hex
+*.bin
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
